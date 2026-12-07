@@ -1,4 +1,1 @@
 this is right code
-
-
-this is wrong code
